@@ -3,7 +3,7 @@
 <p align="center">
   <strong>Aspiring Forward Deployed Engineer</strong> · Mumbai, India<br>
   <a href="https://hishit-fde-portfolio.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://github.com/hishitm?tab=repositories">Browse repositories</a>
+  <a href="https://github.com/HishitMoolya?tab=repositories">Browse repositories</a>
 </p>
 
 Running my own construction business taught me to ask clients to walk me through a task before I build anything. That’s when I learn which steps they repeat, where work gets stuck, and which decisions need a person.
