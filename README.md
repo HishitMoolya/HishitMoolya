@@ -1,28 +1,44 @@
-<h1 align="center">Hishit Moolya</h1>
+# Hishit Moolya
 
-<p align="center">
-  <strong>Aspiring Forward Deployed Engineer</strong> · Mumbai, India<br>
-  <a href="https://hishit-fde-portfolio.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://github.com/HishitMoolya?tab=repositories">Browse repositories</a>
-</p>
+**Software engineer focused on data systems and forward deployment** · Mumbai, India
 
-Running my own construction business taught me to ask clients to walk me through a task before I build anything. That’s when I learn which steps they repeat, where work gets stuck, and which decisions need a person.
+[Portfolio and meeting requests](https://hishit-fde-portfolio.vercel.app/) · [GitHub projects](https://github.com/HishitMoolya?tab=repositories)
 
-That’s what draws me to forward deployed engineering. I like working directly with the people who use the software, from the first conversation through deployment and feedback.
+If a supplier delivers half an order, how much of the budget is still committed? Running my own construction business taught me to start with questions like this and ask the people doing the work to show me how they handle them.
 
-## What I build
+I’m a computer science graduate interested in early-career roles in software engineering, scientific computing and forward deployed engineering. I like working with users, building the tools they need and testing what happens when the data is incomplete.
 
-- **AI assistants** that run locally, connect to external APIs, and ask for approval before taking actions.
-- **Document search and Q&A** systems that use retrieval-augmented generation (RAG) to answer questions and cite the passages behind each answer.
-- **Data tools** that turn sales records into forecasts and dashboards for planning.
+## Selected projects
+
+### [Foregrid](https://github.com/HishitMoolya/foregrid-sales-intelligence) · Forecasting and data quality
+
+Can a trained model beat repeating the last week of sales? I used Python and SQL to check the input data, compare models over time and test a four-week forecast on unseen dates. The notebook includes synthetic data, the baseline and a breakdown by store.
+
+[Read the Jupyter analysis](https://github.com/HishitMoolya/foregrid-sales-intelligence/blob/main/notebooks/forecast_validation.ipynb) · [Inspect the PostgreSQL schema](https://github.com/HishitMoolya/foregrid-sales-intelligence/tree/main/migrations/versions) · [Run history](https://github.com/HishitMoolya/foregrid-sales-intelligence/actions)
+
+### [SiteLedger](https://github.com/HishitMoolya/siteledger) · Construction operations
+
+Owners, engineers and accounts staff track an order from approval to delivery and payment. A partial delivery moves only the received quantity into site costs. The integration tests follow an event from PostgreSQL through a Rust component and Kafka on a temporary Kubernetes cluster.
+
+[Try the demo](https://siteledger-hm.onrender.com/) · [See the three logins](https://github.com/HishitMoolya/siteledger#demo-logins) · [Inspect the cluster test](https://github.com/HishitMoolya/siteledger/blob/main/tests/cluster.sh)
+
+### [Traceboard MCP](https://github.com/HishitMoolya/traceboard-mcp) · Software quality
+
+Which tests might a code change affect? This Python tool traces imports between files and links each suggested test to the source lines behind the recommendation.
+
+[Explore a change](https://traceboard-mcp.onrender.com/) · [Read the architecture](https://github.com/HishitMoolya/traceboard-mcp/blob/main/docs/architecture.md)
+
+## Other experiments
+
+- [GraphGuard](https://github.com/HishitMoolya/GraphGuard) compares graph and tabular fraud detection models while keeping future transactions out of past predictions.
+- [Trialframe](https://github.com/HishitMoolya/trialframe) compares two AI runs on the same prompts and highlights failures that an average score can hide.
+- [Folio](https://github.com/HishitMoolya/folio-rag) answers questions about uploaded documents and links each answer to supporting passages.
+- [Relay](https://github.com/HishitMoolya/relay) connects local assistant workflows to external services and asks for approval before changes.
 
 ## Tools I use
 
-| Area | Technologies |
+| Area | Tools |
 | --- | --- |
-| Languages | Python, JavaScript, SQL |
-| AI and data | pandas, scikit-learn, TensorFlow, OpenCV, Ollama |
-| Web and APIs | React, Flask, Node.js, REST APIs |
-| Deployment | Git, Docker, Vercel, Hugging Face Spaces |
-
-I’m interested in **early-career roles in forward deployed engineering and applied AI**. You can [request a meeting through my portfolio](https://hishit-fde-portfolio.vercel.app/).
+| Data analysis | Python, SQL, Jupyter, pandas, NumPy, scikit-learn |
+| Applications | TypeScript, JavaScript, Rust, FastAPI, React, PostgreSQL |
+| Testing and deployment | Git, GitHub Actions, Playwright, Docker, Kafka, Kubernetes, Terraform |
