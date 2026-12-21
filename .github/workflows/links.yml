@@ -1,0 +1,57 @@
+name: Profile links
+on:
+  push:
+    paths: [README.md, .github/workflows/links.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Check public repositories, source paths and demo pages
+        shell: python
+        run: |
+          import concurrent.futures
+          import pathlib
+          import re
+          import time
+          import urllib.request
+          from urllib.parse import urlsplit
+
+          urls = set(re.findall(r'\]\((https://[^)]+)\)', pathlib.Path("README.md").read_text()))
+          assert urls
+
+          def check(url):
+              parts = urlsplit(url)
+              if parts.hostname == "github.com":
+                  owner, repo, *path = parts.path.strip("/").split("/")
+                  assert owner == "HishitMoolya"
+                  tail = "/".join(path[2:]) if path else "README.md"
+                  if path and path[0] == "tree":
+                      target = f"https://api.github.com/repos/{owner}/{repo}/contents/{tail}"
+                  else:
+                      target = f"https://raw.githubusercontent.com/{owner}/{repo}/main/{tail}"
+              else:
+                  assert parts.hostname in {
+                      "hishit-fde-portfolio.vercel.app", "conduit-hm.onrender.com",
+                      "trialframe.onrender.com", "traceboard-mcp.onrender.com"
+                  }
+                  target = url
+              for delay in (0, 8, 20):
+                  time.sleep(delay)
+                  try:
+                      with urllib.request.urlopen(target, timeout=50) as response:
+                          if response.status == 200 and response.read(256):
+                              print("OK", url, flush=True)
+                              return True
+                  except OSError as error:
+                      print(url, error, flush=True)
+              print("::error::Check link " + url)
+              return False
+
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+              results = list(pool.map(check, sorted(urls)))
+          assert all(results)
