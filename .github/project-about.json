@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Conduit",
+    "description": "Map and validate CSV and JSON exports, review exceptions and deliver approved records through MCP with retries and receipts.",
+    "topics": "mcp,model-context-protocol,enterprise-integration,data-validation,workflow-automation,nodejs,postgresql,supabase,rest-api"
+  },
+  {
+    "name": "folio-rag",
+    "description": "Ask questions across documents in your browser, compare conflicting answers and follow citations to the original text.",
+    "topics": "rag,document-search,langchainjs,information-retrieval,local-first,javascript,question-answering"
+  },
+  {
+    "name": "foregrid-sales-intelligence",
+    "description": "Validate sales exports, compare store and product forecasts against a weekly baseline and review errors on unseen dates.",
+    "topics": "time-series,forecasting,sales-forecasting,python,fastapi,postgresql,scikit-learn,data-quality"
+  },
+  {
+    "name": "GraphGuard",
+    "description": "Compare graph neural networks and tabular models for fraud detection using chronological splits and synthetic transactions.",
+    "topics": "fraud-detection,graph-neural-networks,temporal-graphs,machine-learning,python,scikit-learn,model-evaluation"
+  },
+  {
+    "name": "siteledger",
+    "description": "Track purchase orders, partial deliveries, inventory and billing across role-based workspaces with PostgreSQL and Kafka.",
+    "topics": "procurement,inventory-management,event-driven-architecture,kafka,postgresql,typescript,react,rust,kubernetes"
+  },
+  {
+    "name": "ai-job-match-analyser",
+    "description": "Compare a PDF or DOCX resume with up to five job postings. Review matching skills, missing keywords and formatting feedback.",
+    "topics": "resume-parser,job-matching,skill-extraction,python,fastapi,react,document-processing"
+  },
+  {
+    "name": "loan-approval-project",
+    "description": "Explore how a random forest learns a fictional loan decision rule. Compare predictions with synthetic labels and a majority baseline.",
+    "topics": "machine-learning,random-forest,classification,synthetic-data,model-evaluation,scikit-learn,python,fastapi"
+  },
+  {
+    "name": "veritas-fake-news-detector",
+    "description": "Inspect English articles for emphatic language, repeated punctuation and attribution. Review the exact passages behind each finding.",
+    "topics": "text-analysis,media-literacy,explainability,natural-language-processing,python,fastapi,beautifulsoup"
+  },
+  {
+    "name": "relay",
+    "description": "A local-first AI assistant for tasks, research and developer workflows. Run models with Ollama, connect external APIs and review actions before they run.",
+    "topics": "ai-assistants,local-first,local-llm,ollama,python,sqlite,tool-calling,workflow-automation"
+  },
+  {
+    "name": "traceboard-mcp",
+    "description": "A read-only MCP server for exploring public codebases. Search symbols, trace dependencies and identify affected tests with commit-pinned GitHub citations. Includes a browser playground, stdio and Streamable HTTP.",
+    "topics": "code-search,dependency-graph,developer-tools,fastmcp,mcp,mcp-server,model-context-protocol,python,static-analysis"
+  },
+  {
+    "name": "trialframe",
+    "description": "AI evaluation dashboard built in Rust and WebAssembly. Compare model outputs on matched cases, investigate regressions, and enforce quality, cost and latency gates in CI.",
+    "topics": "ai-evaluation,dashboard,developer-tools,llm-evaluation,model-evaluation,regression-testing,rust,webassembly"
+  }
+]
