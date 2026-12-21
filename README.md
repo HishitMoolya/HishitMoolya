@@ -10,6 +10,12 @@ I’m a computer science graduate interested in early-career roles in software e
 
 ## Selected projects
 
+### [Conduit](https://github.com/HishitMoolya/Conduit) · Enterprise integration
+
+Which records need a person’s attention? I built Conduit to map unfamiliar CSV and JSON columns, flag exceptions and send reviewed records through MCP. The demo shows how a team can route low-stock items while holding missing counts for correction. The tests cover duplicate transfers, stalled deliveries and PostgreSQL workspace isolation.
+
+[Try the live workbench](https://conduit-hm.onrender.com/) · [Follow the walkthrough](https://github.com/HishitMoolya/Conduit/blob/main/docs/pilot.md) · [See the integration tests](https://github.com/HishitMoolya/Conduit/actions)
+
 ### [Foregrid](https://github.com/HishitMoolya/foregrid-sales-intelligence) · Forecasting and data quality
 
 Can a trained model beat repeating the last week of sales? I used Python and SQL to check the input data, compare models over time and test a four-week forecast on unseen dates. The notebook includes synthetic data, the baseline and a breakdown by store.
