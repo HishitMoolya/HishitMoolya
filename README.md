@@ -1,26 +1,36 @@
 # Hishit Moolya
 
-**Software engineering · Data systems · Applied AI**  
-Mumbai, India · B.Tech in Computer Science and Engineering, 2026 · [Portfolio](https://hishit-fde-portfolio.vercel.app/)
+**Software engineer · Systems integration, data and applied AI**  
+Mumbai, India · [Portfolio & meeting requests](https://hishit-fde-portfolio.vercel.app/) · [Try Conduit](https://conduit-hm.onrender.com/)
 
-I’m looking for an early-career role in **forward deployed engineering**. I like sitting down with the people who run a process, tracing where their data goes and building tools they can check for themselves.
+## About me
 
-One example is [Conduit](https://github.com/HishitMoolya/Conduit). A blank stock count and a zero can look identical after an import. One needs a recount. The other may need a purchase order. I built a review step that keeps those decisions separate and shows exactly which records reached the destination.
+I’m a 2026 Computer Science and Engineering graduate from NMAM Institute of Technology. I’m looking for early-career opportunities in **forward deployed engineering** and software engineering, including roles abroad.
 
-[Try the inventory demo](https://conduit-hm.onrender.com/) · [Walk through a pilot](https://github.com/HishitMoolya/Conduit/blob/main/docs/pilot.md) · [Inspect the tests](https://github.com/HishitMoolya/Conduit/tree/main/tests)
+I like working directly with the people who will use a tool. My starting point is usually a question like *“Can you show me the last record you had to fix by hand?”* That example helps me decide what to automate, where a person should review the result and which failure to test first.
 
-## Selected projects
+## Featured project
 
-| Project | Engineering question | What to inspect |
+### [Conduit](https://github.com/HishitMoolya/Conduit) · Enterprise data integration
+
+A warehouse export has eight rows. Three products need restocking, one has a missing count and four need no action. Treating a blank as zero would create a false alert.
+
+I built Conduit to separate those cases before a transfer. It imports CSV and JSON over REST, uses the Model Context Protocol (MCP) for review and delivery, and returns a receipt that the operator can inspect. The same workflow handles unassigned contacts and overdue support tickets.
+
+[Open the workbench](https://conduit-hm.onrender.com/) · [Follow the pilot](https://github.com/HishitMoolya/Conduit/blob/main/docs/pilot.md) · [Inspect the integration test](https://github.com/HishitMoolya/Conduit/blob/main/tests/transport.test.mjs)
+
+## Selected work
+
+| Project | What I built | Explore |
 | --- | --- | --- |
-| [Trialframe](https://github.com/HishitMoolya/trialframe) · Rust | Should an AI release ship if more tests pass but one identity check fails? | [Review the blocked release](https://trialframe.onrender.com/) to see why improving from 44 to 54 passes out of 60 still left a critical failure. |
-| [Traceboard MCP](https://github.com/HishitMoolya/traceboard-mcp) · Python | Which tests might a change to a shared module affect? | In the [playground](https://traceboard-mcp.onrender.com/), choose **Plan a change** and follow the imports to the source lines. |
-| [Foregrid](https://github.com/HishitMoolya/foregrid-sales-intelligence) · Python and SQL | Does a trained forecast beat repeating last week’s sales? | In a [28-day test on synthetic data](https://github.com/HishitMoolya/foregrid-sales-intelligence/blob/main/notebooks/forecast_validation.ipynb), weighted absolute percentage error fell from 5.91% to 5.22%. |
+| [Trialframe](https://github.com/HishitMoolya/trialframe) | A Rust evaluation tool for comparing AI releases. In the sample, passes rise from 44 to 54 out of 60, yet one missed identity check blocks the release. | [Review the decision](https://trialframe.onrender.com/) |
+| [Traceboard MCP](https://github.com/HishitMoolya/traceboard-mcp) | A Python MCP server that traces imports from a changed module to affected tests and shows the source lines behind each suggestion. | [Plan a change](https://traceboard-mcp.onrender.com/) |
+| [Foregrid](https://github.com/HishitMoolya/foregrid-sales-intelligence) | A forecasting pipeline that checks sales exports and compares models against a weekly baseline. On a 28-day synthetic holdout, weighted absolute percentage error fell from 5.91% to 5.22%. | [Read the notebook](https://github.com/HishitMoolya/foregrid-sales-intelligence/blob/main/notebooks/forecast_validation.ipynb) |
 
-## More work
+I also built [GraphGuard](https://github.com/HishitMoolya/GraphGuard) to compare fraud detection models over time, [Folio](https://github.com/HishitMoolya/folio-rag) to answer questions with document citations and [Relay](https://github.com/HishitMoolya/relay) to run local assistant workflows with approval steps.
 
-- [GraphGuard](https://github.com/HishitMoolya/GraphGuard) compares graph models with simpler fraud classifiers while keeping future transactions out of past predictions.
-- [Folio](https://github.com/HishitMoolya/folio-rag) lets readers trace a document answer back to the passages that support it.
-- [Relay](https://github.com/HishitMoolya/relay) runs assistant workflows locally and asks for approval before making changes.
+## Tools I use
 
-I work across **Python, TypeScript, Rust and PostgreSQL**. I use Docker, GitHub Actions and Playwright to make the projects easier to run and verify.
+- **Applications and integrations** · Python, TypeScript, Rust, Node.js, FastAPI, React, REST, MCP
+- **Data and machine learning** · SQL, PostgreSQL, Supabase, pandas, scikit-learn
+- **Testing and deployment** · Docker, GitHub Actions, Playwright, pytest
